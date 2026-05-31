@@ -1,0 +1,6 @@
+{
+  "name": "Bubbly Bounce",
+  "description": "An addictive 2D cartoon jumping game where you guide a bouncy creature across moving platforms, dodge spiky obstacles, collect shiny coins, unlock funny skins, and climb through multiple levels with interactive Web Audio sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

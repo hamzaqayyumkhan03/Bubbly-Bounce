@@ -1,0 +1,16 @@
+{
+  "name": "Jump Odyssey Mobile",
+  "short_name": "Jump Odyssey",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#E0F2FE",
+  "theme_color": "#E0F2FE",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
